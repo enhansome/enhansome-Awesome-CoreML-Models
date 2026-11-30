@@ -1406,7 +1406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:27:25.648Z",
+    "last_updated": "2026-11-30T18:59:43.277Z",
     "original_repository_info": {
       "archived": false,
       "description": "Largest list of models for Core ML (for iOS 11+)",
@@ -1418,7 +1418,7 @@
       "open_issues": 17,
       "owner": "likedan",
       "repo": "Awesome-CoreML-Models",
-      "stars": 7080,
+      "stars": 7081,
       "topics": [
         "apple",
         "awesome",
