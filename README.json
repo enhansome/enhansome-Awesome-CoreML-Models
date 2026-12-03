@@ -321,7 +321,7 @@
             "open_issues": 1,
             "owner": "tucan9389",
             "repo": "DepthPrediction-CoreML",
-            "stars": 138,
+            "stars": 137,
             "topics": [
               "coreml",
               "depth-prediction",
@@ -1072,11 +1072,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:50:15Z",
-            "open_issues": 1271,
+            "last_commit": "2026-12-03T06:59:20Z",
+            "open_issues": 1272,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77630,
             "topics": []
           },
           "first_seen": "2026-08-28T18:36:33.184Z"
@@ -1093,11 +1093,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:50:15Z",
-            "open_issues": 1271,
+            "last_commit": "2026-12-03T06:59:20Z",
+            "open_issues": 1272,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77630,
             "topics": []
           },
           "first_seen": "2026-08-28T18:36:33.184Z"
@@ -1406,7 +1406,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:06:10.711Z",
+    "last_updated": "2026-12-03T07:00:19.066Z",
     "original_repository_info": {
       "archived": false,
       "description": "Largest list of models for Core ML (for iOS 11+)",
@@ -1418,7 +1418,7 @@
       "open_issues": 17,
       "owner": "likedan",
       "repo": "Awesome-CoreML-Models",
-      "stars": 7081,
+      "stars": 7082,
       "topics": [
         "apple",
         "awesome",
